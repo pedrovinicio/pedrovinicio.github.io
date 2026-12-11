@@ -25,7 +25,7 @@ Record the post slug next to an image when it's used, so the feed doesn't repeat
 | `01_penalti.png` | 2026-10-25-copa-nacional, 2026-12-10-fast-eleven-penalti-quem-bate |
 | `02_tatica.png` | 2026-10-14-ranking-treinadores, 2026-11-11-sair-da-divisao-4 |
 | `03_transferencia.png` | 2026-10-31-vender-ou-segurar, 2026-12-02-fast-eleven-proposta-de-clube |
-| `04_vestiario.png` | 2026-10-21-moral-do-tecnico |
+| `04_vestiario.png` | 2026-10-21-moral-do-tecnico, 2026-12-13-fast-eleven-folego-46 |
 | `05_entrada_em_campo.png` | 2026-10-17-multiplas-carreiras, 2026-11-01-notas-dinamicas |
 | `06_trofeu.png` | 2026-10-24-compartilhar-conquistas |
 | `07_promocao.png` | 2026-10-14-ranking-treinadores, 2026-11-07-acesso-e-rebaixamento |
