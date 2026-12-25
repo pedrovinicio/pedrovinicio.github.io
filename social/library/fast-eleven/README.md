@@ -23,12 +23,12 @@ Record the post slug next to an image when it's used, so the feed doesn't repeat
 | File | Used in |
 | :-- | :-- |
 | `01_penalti.png` | 2026-10-25-copa-nacional, 2026-12-10-fast-eleven-penalti-quem-bate |
-| `02_tatica.png` | 2026-10-14-ranking-treinadores, 2026-11-11-sair-da-divisao-4 |
+| `02_tatica.png` | 2026-10-14-ranking-treinadores, 2026-11-11-sair-da-divisao-4, 2026-12-31-fast-eleven-metas-2027 |
 | `03_transferencia.png` | 2026-10-31-vender-ou-segurar, 2026-12-02-fast-eleven-proposta-de-clube |
 | `04_vestiario.png` | 2026-10-21-moral-do-tecnico, 2026-12-13-fast-eleven-folego-46 |
-| `05_entrada_em_campo.png` | 2026-10-17-multiplas-carreiras, 2026-11-01-notas-dinamicas |
+| `05_entrada_em_campo.png` | 2026-10-17-multiplas-carreiras, 2026-11-01-notas-dinamicas, 2026-12-31-fast-eleven-metas-2027 |
 | `06_trofeu.png` | 2026-10-24-compartilhar-conquistas, 2026-12-19-fast-eleven-dobradinha-ou-invencivel |
-| `07_promocao.png` | 2026-10-14-ranking-treinadores, 2026-11-07-acesso-e-rebaixamento |
+| `07_promocao.png` | 2026-10-14-ranking-treinadores, 2026-11-07-acesso-e-rebaixamento, 2026-12-31-fast-eleven-metas-2027 |
 | `08_chute.png` | 2026-10-28-calendario, 2026-11-08-velocidade-do-jogo |
-| `09_torcida.png` | 2026-10-21-moral-do-tecnico, 2026-11-19-fast-eleven-jogar-em-casa |
+| `09_torcida.png` | 2026-10-21-moral-do-tecnico, 2026-11-19-fast-eleven-jogar-em-casa, 2026-12-31-fast-eleven-metas-2027 |
 | `10_estadio.png` | 2026-10-18-qual-liga, 2026-11-21-fast-eleven-ataque-ou-retranca |
