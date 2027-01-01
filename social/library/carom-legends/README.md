@@ -17,3 +17,4 @@ Use with `make_post.py` as `"bg": "library/carom-legends/<file>"` (adjust `bg_x`
 | :-- | :-- |
 | 2026-12-16-carom-legends-campeonatos | cups_grid.png, cup_arcade.png, cup_tokyo.png, cup_beach.png |
 | 2026-12-20-carom-legends-rating-1200 | cup_dragon.png |
+| 2027-01-07-carom-legends-regras-da-saida | cup_tokyo.png, cup_arcade.png |
